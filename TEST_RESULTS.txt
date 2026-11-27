@@ -1,0 +1,9 @@
+test_help_flow (test_demo.SmartFallTests.test_help_flow) ... ok
+test_safe_flow (test_demo.SmartFallTests.test_safe_flow) ... ok
+test_split_and_combined_tcp_messages (test_demo.SmartFallTests.test_split_and_combined_tcp_messages) ... ok
+test_truncated_tcp_message (test_demo.SmartFallTests.test_truncated_tcp_message) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.091s
+
+OK
